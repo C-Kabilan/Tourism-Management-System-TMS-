@@ -1,0 +1,64 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f4f9;
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #5a8dff;
+    color: white;
+}
+
+header img {
+    width: 60%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* Centering main content */
+.center-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Style for selection container */
+.selection-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+/* Styling dropdowns */
+.selection-container select {
+    padding: 8px;
+    font-size: 1rem;
+}
+
+/* Explore button styling */
+.explore-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #ff6363;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
+
+.explore-button:hover {
+    background-color: #ff2e2e;
+}
